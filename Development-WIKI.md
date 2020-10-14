@@ -13,6 +13,7 @@
 * @fortawesome/free-regular-svg-icons
 * @fortawesome/free-brands-svg-icons
 * @fortawesome/react-fontawesome
+* gatsby-plugin-fontawesome-css
 
 ### Title
 * react-helmet
