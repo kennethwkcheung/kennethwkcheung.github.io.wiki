@@ -19,4 +19,6 @@
 * react-helmet
 * gatsby-plugin-react-helmet
 
-### XXX
+### Config Files
+* gatsby-config.js
+
