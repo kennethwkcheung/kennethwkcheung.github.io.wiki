@@ -8,6 +8,7 @@
 * reactstrap
 
 ### Title
+* react-helmet
 * gatsby-plugin-react-helmet
 
 ### XXX
