@@ -9,7 +9,8 @@
 * normalize.css (Normalize different browsers' default style of each element)
 
 ### Font
-* gatsby-plugin-google-fonts-v2
+* fontsource-jaldi
+* fontsource-zilla-slab
 
 ### Icon
 * @fortawesome/fontawesome-svg-core
