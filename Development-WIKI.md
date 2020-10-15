@@ -26,4 +26,4 @@
 
 ### Config Files
 * gatsby-config.js
-
+* gatsby-browser.js
