@@ -24,6 +24,10 @@
 * react-helmet
 * gatsby-plugin-react-helmet
 
+### Browser Features Checking
+* modernizr
+
 ### Config Files
 * gatsby-config.js
 * gatsby-browser.js
+
