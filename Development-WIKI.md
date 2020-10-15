@@ -6,6 +6,10 @@
 ### Style
 * bootstrap
 * reactstrap
+* normalize.css (Normalize different browsers' default style of each element)
+
+### Font
+* gatsby-plugin-google-fonts
 
 ### Icon
 * @fortawesome/fontawesome-svg-core
@@ -15,7 +19,7 @@
 * @fortawesome/react-fontawesome
 * gatsby-plugin-fontawesome-css
 
-### Title
+### HTML Header
 * react-helmet
 * gatsby-plugin-react-helmet
 
